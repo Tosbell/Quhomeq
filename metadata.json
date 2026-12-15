@@ -1,0 +1,8 @@
+{
+  "name": "QuHome",
+  "description": "A lightweight, privacy-focused minimalist launcher featuring gesture navigation, custom widgets, and a clutter-free, battery-optimized interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist geometric QuHome monochrome glyph centered inside the 66dp adaptive safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,32C41.85,32 32,41.85 32,54C32,66.15 41.85,76 54,76C58.85,76 63.33,74.43 66.97,71.77L71.76,76.56C72.93,77.73 74.83,77.73 76,76.56C77.17,75.39 77.17,73.49 76,72.32L71.43,67.75C74.3,63.95 76,59.17 76,54C76,41.85 66.15,32 54,32ZM54,68C46.27,68 40,61.73 40,54C40,46.27 46.27,40 54,40C61.73,40 68,46.27 68,54C68,61.73 61.73,68 54,68Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,47A7,7 0 1,0 54,61A7,7 0 1,0 54,47Z" />
+</vector>

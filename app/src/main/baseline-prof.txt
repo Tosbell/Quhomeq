@@ -1,0 +1,52 @@
+# QuHome ART Baseline Profile
+# Pre-compiles hot cold-start, Home screen, App Drawer, icon rendering, wallpaper decoding,
+# and search paths ahead-of-time via androidx.profileinstaller for instant launch and
+# jank-free scrolling on budget & mid-range Android devices.
+
+# Activity & Lifecycle Startup
+HSPLcom/example/MainActivity;->**(**)**
+Lcom/example/MainActivity;
+Lcom/example/MainActivity$**;
+
+# ViewModels & Repositories
+HSPLcom/example/viewmodel/LauncherViewModel;->**(**)**
+Lcom/example/viewmodel/LauncherViewModel;
+HSPLcom/example/viewmodel/CommunicationViewModel;->**(**)**
+Lcom/example/viewmodel/CommunicationViewModel;
+HSPLcom/example/viewmodel/DynamicIslandViewModel;->**(**)**
+Lcom/example/viewmodel/DynamicIslandViewModel;
+HSPLcom/example/data/LauncherRepository;->**(**)**
+Lcom/example/data/LauncherRepository;
+HSPLcom/example/data/AppRepository;->**(**)**
+Lcom/example/data/AppRepository;
+HSPLcom/example/data/CuratedWallpaperCache;->**(**)**
+Lcom/example/data/CuratedWallpaperCache;
+
+# Models & Core Engines
+Lcom/example/model/LauncherPreferences;
+Lcom/example/model/InstalledApp;
+Lcom/example/model/HomeItem;
+Lcom/example/model/PerformanceMode;
+HSPLcom/example/system/DevicePerformanceHelper;->**(**)**
+Lcom/example/system/DevicePerformanceHelper;
+Lcom/example/system/DevicePerformanceProfile;
+HSPLcom/example/system/HomeGridEngine;->**(**)**
+HSPLcom/example/system/UniversalSearchEngine;->**(**)**
+HSPLcom/example/system/T9DialerEngine;->**(**)**
+HSPLcom/example/system/OemSurvivalHelper;->**(**)**
+
+# Theme & Hot UI Composables
+HSPLcom/example/ui/theme/ThemeKt;->**(**)**
+Lcom/example/ui/theme/ThemeKt;
+HSPLcom/example/ui/screens/HomeScreenKt;->**(**)**
+Lcom/example/ui/screens/HomeScreenKt;
+HSPLcom/example/ui/screens/AppDrawerScreenKt;->**(**)**
+Lcom/example/ui/screens/AppDrawerScreenKt;
+HSPLcom/example/ui/components/MinimalistArtworkKt;->**(**)**
+Lcom/example/ui/components/MinimalistArtworkKt;
+HSPLcom/example/ui/components/AppIconRendererKt;->**(**)**
+Lcom/example/ui/components/AppIconRendererKt;
+HSPLcom/example/ui/components/BuiltInWidgetsPackKt;->**(**)**
+Lcom/example/ui/components/BuiltInWidgetsPackKt;
+HSPLcom/example/ui/components/DynamicIslandOverlayKt;->**(**)**
+Lcom/example/ui/components/DynamicIslandOverlayKt;

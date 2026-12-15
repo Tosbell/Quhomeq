@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">QuHome</string>
+    <string name="search_hint">Cari aplikasi, kontak, pesan, atau hitungan…</string>
+    <string name="search_clear">Hapus pencarian</string>
+    <string name="minimalist_search_title">Pencarian Universal</string>
+    <string name="minimalist_search_subtitle">Usap ke atas atau ketuk di luar untuk menutup</string>
+    <string name="lock_accessibility_description">Memungkinkan QuHome mengunci layar saat mengetuk dua kali layar utama. QuHome tidak membaca teks atau kata sandi.</string>
+    <string name="notification_listener_label">Lencana Ikon QuHome</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_apps">Aplikasi</string>
+    <string name="nav_phone">Telepon</string>
+    <string name="nav_messages">Pesan</string>
+    <string name="nav_contacts">Kontak</string>
+    <string name="nav_settings">Setelan</string>
+    <string name="nav_inspiration_wall">Dinding Inspirasi</string>
+    <string name="focus_standard">Standar</string>
+    <string name="focus_work">Fokus Kerja</string>
+    <string name="focus_evening">Santai Malam</string>
+    <string name="mindful_stay_focused">Tetap Fokus</string>
+    <string name="post_call_message">Pesan</string>
+    <string name="post_call_save">Simpan</string>
+    <string name="post_call_block">Blokir</string>
+    <string name="backup_export">Ekspor cadangan penuh</string>
+    <string name="backup_restore">Pulihkan cadangan</string>
+    <string name="tips_and_gestures">Tips &amp; gestur tersembunyi</string>
+</resources>

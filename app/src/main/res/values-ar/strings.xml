@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">QuHome</string>
+    <string name="search_hint">ابحث في التطبيقات أو جهات الاتصال أو الرسائل أو الحسابات…</string>
+    <string name="search_clear">مسح البحث</string>
+    <string name="minimalist_search_title">البحث الشامل</string>
+    <string name="minimalist_search_subtitle">اسحب للأعلى أو انقر خارجاً للإغلاق</string>
+    <string name="lock_accessibility_description">يسمح لـ QuHome بقفل الشاشة عند النقر المزدوج على الشاشة الرئيسية. لا يقرأ QuHome النصوص أو كلمات المرور.</string>
+    <string name="notification_listener_label">شارات إشعارات QuHome</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_apps">التطبيقات</string>
+    <string name="nav_phone">الهاتف</string>
+    <string name="nav_messages">الرسائل</string>
+    <string name="nav_contacts">جهات الاتصال</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_inspiration_wall">جدار الإلهام</string>
+    <string name="focus_standard">قياسي</string>
+    <string name="focus_work">تركيز العمل</string>
+    <string name="focus_evening">هدوء المساء</string>
+    <string name="mindful_stay_focused">ابقَ مركزاً</string>
+    <string name="post_call_message">رسالة</string>
+    <string name="post_call_save">حفظ</string>
+    <string name="post_call_block">حظر</string>
+    <string name="backup_export">تصدير نسخة احتياطية كاملة</string>
+    <string name="backup_restore">استعادة من نسخة احتياطية</string>
+    <string name="tips_and_gestures">نصائح وإيماءات مخفية</string>
+</resources>

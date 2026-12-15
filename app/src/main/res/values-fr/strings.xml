@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">QuHome</string>
+    <string name="search_hint">Rechercher apps, contacts, messages ou calculs…</string>
+    <string name="search_clear">Effacer la recherche</string>
+    <string name="minimalist_search_title">Recherche universelle</string>
+    <string name="minimalist_search_subtitle">Glissez vers le haut ou touchez à l’extérieur pour fermer</string>
+    <string name="lock_accessibility_description">Autorise QuHome à verrouiller votre écran par double appui sur l’accueil. QuHome ne lit ni textes ni mots de passe.</string>
+    <string name="notification_listener_label">Pastilles d’icônes QuHome</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_apps">Applications</string>
+    <string name="nav_phone">Téléphone</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="nav_inspiration_wall">Mur d’inspiration</string>
+    <string name="focus_standard">Standard</string>
+    <string name="focus_work">Mode Travail</string>
+    <string name="focus_evening">Mode Soirée</string>
+    <string name="mindful_stay_focused">Rester concentré</string>
+    <string name="post_call_message">Message</string>
+    <string name="post_call_save">Enregistrer</string>
+    <string name="post_call_block">Bloquer</string>
+    <string name="backup_export">Exporter la sauvegarde complète</string>
+    <string name="backup_restore">Restaurer une sauvegarde</string>
+    <string name="tips_and_gestures">Astuces et gestes cachés</string>
+</resources>
